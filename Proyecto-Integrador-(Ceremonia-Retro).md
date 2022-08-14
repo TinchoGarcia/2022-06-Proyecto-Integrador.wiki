@@ -3,4 +3,5 @@ Se suplió la falta de experiencia y conocimientos teóricos con trabajo en equi
 Proponemos de aqui en adelante más encuentros para coordinar actividades y realizar ejercicios en equipo.
 
 [Herramienta para Retro](https://ideaboardz.com/for/Retro%20de%20Proyecto%20Integrador/4598031)
+[Retrospectiva-Trello](https://ibb.co/1dBDKFH)
 
